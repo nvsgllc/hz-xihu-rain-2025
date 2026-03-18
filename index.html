@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>杭州西湖区 2025 年降水量可视化（Mock）</title>
+  <link rel="stylesheet" href="./style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/echarts@5/dist/echarts.min.js"></script>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <h1>杭州西湖区 2025 年降水量可视化</h1>
+      <p class="subtitle">当前为模拟数据（Mock），未来可替换为真实历史降水 API</p>
+    </header>
+
+    <main>
+      <section class="card">
+        <h2>逐日降水量（mm）</h2>
+        <div id="daily-chart" class="chart"></div>
+      </section>
+
+      <section class="card">
+        <h2>按月累计降水量（mm）</h2>
+        <div id="monthly-chart" class="chart"></div>
+      </section>
+
+      <section class="card info">
+        <h3>说明</h3>
+        <ul>
+          <li>数据来源：当前为 <strong>本地模拟数据</strong>，非真实气象观测。</li>
+          <li>年份：2025 年，地点：杭州市西湖区（近似经纬度）。</li>
+          <li>未来接入真实 API 时，只需生成同结构的 <code>precipitation-2025.json</code> 并替换即可。</li>
+        </ul>
+      </section>
+    </main>
+
+    <footer>
+      <p>Built for Robin · Mock data only · 2025 precipitation demo</p>
+    </footer>
+  </div>
+
+  <script src="./scripts/chart.js"></script>
+</body>
+</html>
